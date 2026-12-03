@@ -1,0 +1,15 @@
+parquet_attributes_encoding/pii:
+  span_attributes: [user.id, user.email]
+  resource_attributes: [tenant.id]
+parquet_attributes_encoding/snappy:
+  span_attributes: [user.id]
+  compression: snappy
+parquet_attributes_encoding/no_attributes:
+  compression: zstd
+parquet_attributes_encoding/duplicate:
+  span_attributes: [user.id, user.id]
+parquet_attributes_encoding/empty_key:
+  resource_attributes: [""]
+parquet_attributes_encoding/bad_compression:
+  span_attributes: [user.id]
+  compression: lzo

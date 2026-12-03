@@ -1,0 +1,16 @@
+display_name: Parquet Attributes Encoding Extension
+type: parquet_attributes_encoding
+description: Marshals selected span and resource attributes into a sorted Parquet attribute index keyed by trace and span ID.
+
+status:
+  disable_codecov_badge: true
+  class: extension
+  stability:
+    development: [extension]
+  distributions: []
+  codeowners:
+    active: [adcharre]
+
+tests:
+  config:
+    span_attributes: [user.id]

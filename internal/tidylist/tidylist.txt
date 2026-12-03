@@ -81,6 +81,7 @@ pkg/translator/faro
 exporter/faroexporter
 extension/encoding
 extension/encoding/otlpencodingextension
+extension/encoding/parquetattributesencodingextension
 exporter/fileexporter
 exporter/googlecloudexporter
 exporter/googlecloudpubsubexporter
